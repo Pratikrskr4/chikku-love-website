@@ -130,7 +130,7 @@ export default function HeroSection() {
         onPause={() => setIsPlaying(false)}
       >
         <source
-          src="https://assets.mixkit.co/active_storage/sfx/2432/2432-preview.mp3"
+          src="/ishq-hai.mp3"
           type="audio/mpeg"
         />
       </audio>
